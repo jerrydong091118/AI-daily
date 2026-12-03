@@ -1,0 +1,454 @@
+{
+  "date": "2026-12-03",
+  "total": 56,
+  "articles": [
+    {
+      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+      "link": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+      "summary": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
+      "published": "2026-12-03",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "published": "2026-12-03",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+      "link": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+      "summary": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.",
+      "published": "2026-12-03",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’",
+      "link": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+      "summary": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robin Denholm said.",
+      "published": "2026-12-03",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+      "link": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+      "summary": "Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
+      "published": "2026-12-03",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "published": "2026-12-03",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "published": "2026-12-03",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "YouTube TV’s base plan price is increasing by $7",
+      "link": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
+      "summary": "The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99.",
+      "published": "2026-12-03",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "The NSA's six steps to prepare for post-quantum cryptography",
+      "link": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+      "summary": "Preparing for quantum-safe encryption means securing today's systems.",
+      "published": "2026-12-03",
+      "source": "Ars Technica",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
+      "link": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+      "summary": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions.",
+      "published": "2026-12-03",
+      "source": "Ars Technica",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+      "published": "2026-12-03",
+      "source": "Ars Technica",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Two intact royal tombs discovered in Guatemalan jungle",
+      "link": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
+      "summary": "The find could help resolve a longstanding debate about a crucial period in Maya history.",
+      "published": "2026-12-03",
+      "source": "Ars Technica",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
+      "link": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/",
+      "summary": "Happy Rocky Day!",
+      "published": "2026-12-03",
+      "source": "Ars Technica",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Google gives Googlebook OS some much-needed attention in big December update",
+      "link": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+      "summary": "Google is addressing several notable pain points in its new laptop OS.",
+      "published": "2026-12-03",
+      "source": "Ars Technica",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+      "link": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
+      "summary": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
+      "published": "2026-12-03",
+      "source": "Ars Technica",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+      "link": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+      "summary": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
+      "published": "2026-12-03",
+      "source": "Ars Technica",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Silicon Valley, is this your king?",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Ba",
+      "published": "2026-12-03",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's mo",
+      "published": "2026-12-03",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "9 big moments from Jensen Huang’s hearing",
+      "link": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+      "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and alleged Chinese spy Alice Huang and Nvid",
+      "published": "2026-12-03",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Congress to Jensen: Seriously?",
+      "link": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
+      "summary": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable companies in the world at the forefront of a rapidly developing technology. But for the",
+      "published": "2026-12-03",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Twitch’s new CEO says gaming prepared him to become an executive",
+      "link": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
+      "summary": "Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily. The news comes one day after Dan Clancy, Twitch's current CEO, said he would be stepping down. Gillett, who in 2019 published a blog post titled \"How Gaming Prepared Me for th",
+      "published": "2026-12-03",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Google’s easy-to-use mesh router is on sale for nearly a third of its usual price",
+      "link": "https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026",
+      "summary": "When it comes to home Wi-Fi, I’m firmly in the camp of “if it ain’t broke, don’t fix it,” but the Google Nest WiFi Pro might convince me to finally upgrade my aging setup. At just $69.99 per unit from Best Buy — down from the single-unit price of $199.99 — the prospect of equipping [&#8230;]",
+      "published": "2026-12-03",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitig",
+      "published": "2026-12-03",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Sony is offering preorders for refurbished PS5s — this is where we’re at",
+      "link": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
+      "summary": "If you’ve been scrambling to buy a PlayStation 5 to gift for the holidays, or just to give yourself to play Grand Theft Auto VI, you know how difficult it’s been to find one. Third-party sellers are happy to gouge the price, but an opportunity to get one while also saving some money? I must [&#8230;",
+      "published": "2026-12-03",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "2026 苹果年度 App 发布：AI 退居幕后，「古法手搓」获大奖",
+      "link": "https://www.ifanr.com/1698237?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "AI 退居幕后，好设计依然是主角。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "published": "2026-12-03",
+      "source": "爱范儿",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "新王 MiniMax M4 突袭！3T，谁说国模掉队了？",
+      "link": "https://www.ifanr.com/1698206?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "MiniMax 重回牌桌！#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "published": "2026-12-03",
+      "source": "爱范儿",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "刚刚！微信完美适配 iPhone Duo，终于没有「公摊面积」",
+      "link": "https://www.ifanr.com/1698183?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "告别屏幕公摊#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "published": "2026-12-03",
+      "source": "爱范儿",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "跨越油电边界，奔驰造出了一套「最适合奔驰车主」的智能系统",
+      "link": "https://www.ifanr.com/1698142?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "智能从来不是电动车的专利，也不只有一种标准答案。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "published": "2026-12-03",
+      "source": "爱范儿",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "刚刚，OpenAI、Anthropic罕见联手，八大巨头紧急呼吁升级密码体系",
+      "link": "https://www.ifanr.com/1698121?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "从 HTTP 全面转向 HTTPS 花了整整十余年时间，留给人类的时间不多了。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "published": "2026-12-03",
+      "source": "爱范儿",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "入职要老板审批，上班是个「e 人」，豆包工作 AI 同事让我们离不开了",
+      "link": "https://www.ifanr.com/1698035?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "编辑部的活现在都让它揽下来了#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "published": "2026-12-03",
+      "source": "爱范儿",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "ChatGPT 四岁了，OpenAI 却迎来最糟糕的一年",
+      "link": "https://www.ifanr.com/1697716?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "OpenAI 需要再创造一次 ChatGPT#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "published": "2026-12-03",
+      "source": "爱范儿",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "「豆包版 Vision Pro」发布，能超越苹果吗？",
+      "link": "https://www.ifanr.com/1697756?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "戴字节眼镜，看 Seedance 短剧#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "published": "2026-12-03",
+      "source": "爱范儿",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
+      "link": "https://sspai.com/post/119984",
+      "summary": "又到年末，一年一度的2026年AppStoreAwards年度应用大奖如期而至。今年，中国大陆地区的AppStore编辑从19款入围作品中选出了五款，四个app奖项分属iPhone、iPad、Mac和 ...查看全文",
+      "published": "2026-12-03",
+      "source": "少数派",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "新玩意 257｜少数派的编辑们最近买了啥？",
+      "link": "https://sspai.com/post/119988",
+      "summary": "编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ...查看全文",
+      "published": "2026-12-03",
+      "source": "少数派",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Oura Ring 5 体验：一枚替代不了手表的戒指",
+      "link": "https://sspai.com/post/119957",
+      "summary": "设备换了一代又一代，真正决定生活走向的，始终还是屏幕之外的我自己。查看全文",
+      "published": "2026-12-03",
+      "source": "少数派",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "IF 2027 参会指南｜拿好这张「入场地图」，别错过你想听的每一场",
+      "link": "http://www.geekpark.net/news/374871",
+      "summary": "点开这篇文章的朋友，先给自己鼓个掌！\n手速在线、运气加持，今年极客公园创新大会为数不多的入场券，被你稳稳收入囊中。\n这份期待，我们不敢怠慢：两天议程里，主舞台和小场深谈双线并行，内容密、选择多。为了让你不迷路、不错过真正想听的那场，我们整理好了这份参会指南。\n建议先收藏，到场前再翻一遍。👇\n&nbsp;\n01\n活动场地\n&nbsp;\n今年我们根据内容板块，将活动分布在四个不同空间。\n为了确保大家在大会两天时间里，不蜻蜓点水，而是真有收获。提醒大家 IF 大会每日的 主舞台 门票和每日单独主题的「小场深谈」门票，是相互独立的，不同的门票只能进入对应会场哦。（ P.S. 设置在会场 A 的一层展区",
+      "published": "2026-12-03",
+      "source": "极客公园",
+      "tag": "Startup"
+    },
+    {
+      "title": "拼多多「免费送货入村」满一年 乡村市场投入初见成效",
+      "link": "http://www.geekpark.net/news/374869",
+      "summary": "作者｜李苏\n编辑｜郑玄\n\n拼多多的长期主义，在乡村物流上的投入还在持续。\n11 月中旬，江西省婺源县甲路村的伞艺基地接待了四百多名前来研学的学生。这个村子制作纸伞的历史相传始于南宋咸淳年间，甲路纸伞制作技艺于 2021 年入选第五批国家级非物质文化遗产代表性项目名录。\n如今每天下午，一辆快递车把村民网购的包裹送进村，返程时带走游客购买的甲路伞。这是拼多多自 2025 年四季度开始试点的免费送货入村项目，目前已覆盖江西、河南等 10 多个省级行政区。\n11 月 19 日，拼多多发布 2026 年第三季度财报，当季营收同比基本持平，公司在免费送货入村等长期项目上的投入仍在继续。\n&nbsp;\n01",
+      "published": "2026-12-03",
+      "source": "极客公园",
+      "tag": "Startup"
+    },
+    {
+      "title": "有多少企业，其实根本没学会怎么用好 AI Coding？",
+      "link": "http://www.geekpark.net/news/374844",
+      "summary": "作者｜Cynthia\n编辑｜靖宇\n\n如果要列一份最了解中国企业 AI 落地进展的人物榜单，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光，肯定算其中一个。\n过去一年，他拜访了近 200 家企业。企业类型各不相同，但把 AI Coding 用进日常开发却是共同的默契。与此同时，他发现，几乎每家企业都困惑于相同的问题：工具买了，代码生成速度提上去了，为什么真实的业务交付效率没涨多少？AI Coding 真的为企业创造了价值了吗？什么是好的 AI Coding 实践？\n对阿里云来说，这也是他们当下最关心的核心命题。过去一年，在 AI 带动下，云服务市场几乎回到了 2018 年以前的增长速度。其中，",
+      "published": "2026-12-03",
+      "source": "极客公园",
+      "tag": "Startup"
+    },
+    {
+      "title": "苹果折叠屏手机问题持续，维修零件短缺；DeepSeek 开源昇腾生产级推理代码；「手搓」入选年度流行语｜极客早知道",
+      "link": "http://www.geekpark.net/news/374816",
+      "summary": "DeepSeek 开源昇腾生产级推理代码，已承接实际用户流量\n\n12 月 2 日消息，DeepSeek 宣布开源 DeepInfer 在华为昇腾平台上的生产级推理代码。此次更新覆盖算子优化、通信与内存管理、任务调度等环节。公司表示，这套方案已经在生产环境中承接 DeepSeek V4.1 Flash 的大规模用户流量，希望帮助其他团队加快国产算力部署。\n根据 DeepSeek 披露的线上数据，在指定昇腾机型、平均输入约 9.84 万 Token 的条件下，首字响应时间的中位数为 277 毫秒，单路输出速度约为每秒 138 个 Token。这些指标对应其公布的具体运行条件。\n报道同时指出，本次开",
+      "published": "2026-12-03",
+      "source": "极客公园",
+      "tag": "Startup"
+    },
+    {
+      "title": "Rethinking governance for AI at scale",
+      "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to ",
+      "published": "2026-12-03",
+      "source": "MIT Tech Review",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Building for two complementary modes of AI work",
+      "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an",
+      "published": "2026-12-03",
+      "source": "MIT Tech Review",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "The Download: A renewables power couple and encryption alarm bells",
+      "link": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths co",
+      "published": "2026-12-03",
+      "source": "MIT Tech Review",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
+      "link": "https://sspai.com/post/119930",
+      "summary": "OpenAI 推出 GPT-6.2 Cyber 网络安全模型、Wine 原生支持 Apple Silicon 等。查看全文",
+      "published": "2026-12-02",
+      "source": "少数派",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
+      "link": "https://sspai.com/post/119918",
+      "summary": "告新版运行对话框和新版搜索即将推送，但如果你不打算等……查看全文",
+      "published": "2026-12-02",
+      "source": "少数派",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "入门到精通：从今天开始成为感冒专家",
+      "link": "https://sspai.com/post/84574",
+      "summary": "感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。查看全文",
+      "published": "2026-12-02",
+      "source": "少数派",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验",
+      "link": "https://sspai.com/post/119867",
+      "summary": "2026年，亚马逊对Kindle产品线进行了新一轮更新，包括Kindle、KindlePaperwhite和KindleColorsoft。其中最吸引我的，是Kindle基础产品线新增的32GB铝金属 ...查看全文",
+      "published": "2026-12-02",
+      "source": "少数派",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等",
+      "link": "https://sspai.com/post/119902",
+      "summary": "123 云盘调整免费下载流量，Meta 推出 Muse Charm 等。查看全文",
+      "published": "2026-12-02",
+      "source": "少数派",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "鸿蒙的「梅特卡夫时刻」：设备破亿，鸿蒙有了更多同行者",
+      "link": "http://www.geekpark.net/news/374815",
+      "summary": "作者｜陈方圆\n编辑｜靖宇\n\n破亿之后的新变化。\n提起鸿蒙，很多人会先想到华为的技术攻坚。随着鸿蒙操作系统的发展，越来越多的开发者、企业和用户也开始参与进来。而当设备规模超过一亿台之后，这些参与者的投入有了哪些变化？\n目前，搭载鸿蒙的设备已超过一亿台，能用的应用和服务有 46 万个，全球注册开发者 1200 万。\n华为轮值董事长徐直军今年 8 月曾公开表示，100 万用户，能验证系统底层能力；1000 万用户，能及时发现体验问题、快速提升体验；1 亿用户，就有了让开发者实现商业闭环的土壤。\n横向对比，安卓从首款商用机到激活量破亿用了约两年八个月，iPhone 从开售到 iOS 设备销量破亿用了约",
+      "published": "2026-12-02",
+      "source": "极客公园",
+      "tag": "Startup"
+    },
+    {
+      "title": "机器人开始求签了，年轻人还想让它干点什么？",
+      "link": "http://www.geekpark.net/news/374784",
+      "summary": "具身智能正在从「少数人的玩具」，走向大众应用。作者｜Li Yuan编辑｜郑玄神明会眷顾机械臂吗？在自变量「具亮计划·全球具身智能黑客松」深圳场，我们遇到了想试一试的两位年轻人。他们的队名叫「一掷得胜」，带来的项目是「赛博求签与掷圣杯」：把潮汕民俗里的「掷杯」搬上桌面，让机械臂掷下一对月牙形的杯筊。一阴一阳，就算得到神明应允。两人还准备了签筒，想把求签的流程也交给机器人。人用手晃一晃的事情，到了机械臂这里，却得琢磨怎样保持倾角、控制频率，让一根签慢慢滑出来。古老仪式里的每一个小动作，都成了新的技术挑战。类似的脑洞，在现场还有不少。机械臂拿起扫把和簸箕，开始清扫桌面；面对一件衣服，要试试从短袖换成",
+      "published": "2026-12-02",
+      "source": "极客公园",
+      "tag": "Startup"
+    },
+    {
+      "title": "英伟达 SpaceX 联手开发太空计算平台；B 站推出 AI 开源先锋计划，亿级流量扶持；「股神」巴菲特去世｜极客早知道",
+      "link": "http://www.geekpark.net/news/374758",
+      "summary": "英伟达联手 SpaceX 开发太空计算平台，计划 2027 年发射\n英伟达宣布与 SpaceX 达成合作，双方将基于 Vera Rubin NVL72 系统开发名为 Kyber Galaxy 的太空计算基础设施，计划于 2027 年通过 SpaceX 火箭发射，为航天产业构建新一代轨道计算平台。\nKyber Galaxy 搭载英伟达 Rubin GPU 和 36 颗 Vera CPU，通过 NVLink 技术互联，组成统一的加速计算系统。\n搭载该系统的轨道数据中心将集成至 SpaceX 卫星，部署于近地轨道，完全依靠太阳能供电。为适应太空环境，该系统采用紧凑型无缆线设计，具备抗辐射及单粒子翻转",
+      "published": "2026-12-02",
+      "source": "极客公园",
+      "tag": "Startup"
+    },
+    {
+      "title": "How renewables can work together for cheaper power",
+      "link": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+      "summary": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn’t always shine and the wind doesn’t always blow, so these key renewable resourc",
+      "published": "2026-12-02",
+      "source": "MIT Tech Review",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+      "link": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia&#8217;s chips were being diverted to Ch",
+      "published": "2026-12-02",
+      "source": "MIT Tech Review",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "link": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Hucki",
+      "published": "2026-12-02",
+      "source": "MIT Tech Review",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "1 颗镜头+ 1 个配件，影石用两年时间，找到运动相机的新增长曲线",
+      "link": "http://www.geekpark.net/news/374753",
+      "summary": "一个月前，我首次见到影石新一代运动相机 Ace Pro 3 时，产品经理的第一个演示动作，就让我吃了一惊：\n他拿起相机，按住镜头外圈一转，直接把机身那块凸出的超广角镜头拧了下来。\n要知道，从 GoPro 把相机绑上冲浪板那天起，超广角就一直长在运动相机的脸上。改变镜头形态，几乎可以算得上是「打破祖宗家法」的行为。\n但运动相机正在变得越来越「不运动」。除了冲浪、跳伞、滑雪等运动场景，更多用户开始用它拍摄 vlog、记录旅行和生活。在影石的用户调研中，用运动相机拍摄运动和生活场景的比例，几乎已经达到了 50:50。\n如果再装上「街拍手柄」这个近最两年越来越火的配件，运动相机的外形越来越接近一台小型",
+      "published": "2026-12-01",
+      "source": "极客公园",
+      "tag": "Startup"
+    },
+    {
+      "title": "Building the next cognitive network",
+      "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilisti",
+      "published": "2026-12-01",
+      "source": "MIT Tech Review",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "The Download: AI’s impacts on cryptography and medicine",
+      "link": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptogra",
+      "published": "2026-12-01",
+      "source": "MIT Tech Review",
+      "tag": "AI & Tech"
+    }
+  ]
+}
