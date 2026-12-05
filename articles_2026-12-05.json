@@ -1,0 +1,414 @@
+{
+  "date": "2026-12-05",
+  "total": 51,
+  "articles": [
+    {
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "published": "2026-12-05",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "published": "2026-12-05",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了",
+      "link": "https://www.ifanr.com/1698821?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "给每个人都配一台「云端真电脑」，国内最像Muse的居然是中国电信的Agent#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "published": "2026-12-05",
+      "source": "爱范儿",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "用了 AI 之后，我变得不幸福了",
+      "link": "https://www.ifanr.com/1698631?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "年轻人的 AI 困境#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "published": "2026-12-05",
+      "source": "爱范儿",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
+      "link": "https://www.ifanr.com/1698837?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "· Anthropic 将通过快速纳入机制进入纳斯达克 100 指数\n· 《旅行青蛙·中国之旅》撤回停运安排，保留玩家记录\n· 一汽-大众确认大众 CC 停产#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "published": "2026-12-05",
+      "source": "爱范儿",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "传特斯拉 FSD 在华开推，售价 6.4 万元；特朗普再次力挺黄仁勋；抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体｜极客早知道",
+      "link": "http://www.geekpark.net/news/374930",
+      "summary": "特斯拉公布中国辅助驾驶套件适用车型，涉及 10 个版本\n12 月 4 日，特斯拉中国官网更新「特斯拉辅助驾驶套件」适用车型名单，覆盖部分 Model 3、Model Y、Model S 和 Model X，共 10 个车型版本。符合条件且已交付、已购买套件的车辆，预计需要 2 至 6 周完成开通准备，具体时间可能延长；车主可通过特斯拉 App 查询自己的车辆是否适用。\n\n据报道，套件售价维持 6.4 万元。该功能可在驾驶员监管下辅助完成变道、通过路口、进出匝道等任务。特斯拉强调，使用时驾驶员仍须负责行车安全，车辆不会因此实现自动驾驶。（来源：每日经济新闻）\n\n\n\n抖音开放平台上线 CLI 能力",
+      "published": "2026-12-05",
+      "source": "极客公园",
+      "tag": "Startup"
+    },
+    {
+      "title": "Yo is back to remind us of a time when the internet was fun",
+      "link": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+      "summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
+      "published": "2026-12-04",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
+      "published": "2026-12-04",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "published": "2026-12-04",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+      "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+      "published": "2026-12-04",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "published": "2026-12-04",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+      "link": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
+      "summary": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
+      "published": "2026-12-04",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
+      "published": "2026-12-04",
+      "source": "Ars Technica",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+      "link": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+      "summary": "LA used 100+ people and 2 helicopters in search for man.",
+      "published": "2026-12-04",
+      "source": "Ars Technica",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+      "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+      "summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+      "published": "2026-12-04",
+      "source": "Ars Technica",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+      "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+      "published": "2026-12-04",
+      "source": "Ars Technica",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Chrome will stop trusting popular HTTPS certificates in March",
+      "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+      "summary": "Google is suddenly hitting the gas on post-quantum HTTPS.",
+      "published": "2026-12-04",
+      "source": "Ars Technica",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Ars Live: How to make sure AI benefits society",
+      "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "published": "2026-12-04",
+      "source": "Ars Technica",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
+      "link": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
+      "summary": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
+      "published": "2026-12-04",
+      "source": "Ars Technica",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "The European Space Agency is seeking its own human spaceflight program",
+      "link": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
+      "summary": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
+      "published": "2026-12-04",
+      "source": "Ars Technica",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its ",
+      "published": "2026-12-04",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO ",
+      "published": "2026-12-04",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Drugs aren’t good for everyone",
+      "link": "https://www.theverge.com/tldr/1050779/dare-for-adults",
+      "summary": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs. [&#8230;]",
+      "published": "2026-12-04",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+      "link": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+      "summary": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Investigating Polar Explor",
+      "published": "2026-12-04",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "The Verge’s 2026 holiday gift guide",
+      "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things r",
+      "published": "2026-12-04",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier,",
+      "published": "2026-12-04",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
+      "link": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
+      "summary": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon, Best Buy, and Target for $99 ($30 [&#8230;]",
+      "published": "2026-12-04",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Sonos adds iPhone home screen widgets to its iOS app",
+      "link": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
+      "summary": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app. The Recently Played widget starts playing music you'v",
+      "published": "2026-12-04",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "AI 已经能「开盒」所有人",
+      "link": "https://www.ifanr.com/1698594?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "AI 已经不知不觉中，改变了人类社会里太多的规则#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "published": "2026-12-04",
+      "source": "爱范儿",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "2026 数码趋势盘点：消费电子的黄金时代结束了",
+      "link": "https://www.ifanr.com/1698489?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "好日子真的会过去#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "published": "2026-12-04",
+      "source": "爱范儿",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "早报｜防范量子计算破解密码，八家巨头呼吁升级标准/MiniMax M4发布，跑通国产算力训推/曝Meta考虑重新做手机",
+      "link": "https://www.ifanr.com/1698418?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "· 比特币跌破 5.3 万美元，17 年前的 200 枚 BTC 突然转移\n· OPPO 与阿里巴巴深化 AI 合作，将探索个人智能体跨应用协作\n· 全球 NAND 闪存营收单季创新高，出货容量环比只增 6%#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "published": "2026-12-04",
+      "source": "爱范儿",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "本周看什么 | 最近值得一看的 9 部作品",
+      "link": "https://sspai.com/post/120038",
+      "summary": "☕️TL;DR近期佳作推荐：[电影]辩护倒数、[法剧]保罗、[动画]愚者之夜、[电影]每时每刻、[纪录片]泰森、[纪录片]马修·派瑞：老友最后的传记、🔦[纪录片]守护解放西·传承季、[真人秀]只是异性 ...查看全文",
+      "published": "2026-12-04",
+      "source": "少数派",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本",
+      "link": "https://sspai.com/post/119145",
+      "summary": "为什么绝大部分人，包括我对于惠普早期的笔记本印象几乎都是 Evo、NX、NC 呢？惠普自家的 OmniBook 系列在「千禧年」之后哪去了？查看全文",
+      "published": "2026-12-04",
+      "source": "少数派",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器",
+      "link": "https://sspai.com/post/119956",
+      "summary": "为什么阅读总是输给短视频我曾经多次在刷短视频刷到疲倦时问自己，如果今天拿一本书来读，哪怕只读一页，会怎么样。我也不止一次在社交媒体上刷到这样的帖子：一边沉迷短视频，一边又反思自己为什么不能少刷一点。短 ...查看全文",
+      "published": "2026-12-04",
+      "source": "少数派",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "派早报：微信适配液态玻璃和 iPhone Duo 等",
+      "link": "https://sspai.com/post/119998",
+      "summary": "Apple 公布 2026 年度应用榜单，OpenAI 的近期动态等。查看全文",
+      "published": "2026-12-04",
+      "source": "少数派",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "MiniMax  M4 旗舰模型发布；DeepSeek 发布开源 AI 风险管控文件； ChatGPT 周活用户超 12 亿｜极客早知道",
+      "link": "http://www.geekpark.net/news/374873",
+      "summary": "MiniMax 旗舰模型 M4 发布：长程编码性能明显提升，适配华为 950DT 及平头哥真武 M890 等国产芯片\n12 月 3 日消息，MiniMax 今日正式发布其新一代原生多模态大模型 M4，并首发上线 MiniMax Code。MiniMax 承诺将在完成内部及第三方安全评测后继续开放模型权重。该模型总参数达 2.74 万亿，单 Token 激活 660 亿参数，支持百万 Token 上下文，是其迄今训练过的最智能模型。\n据介绍，M4 现已经过大规模强化学习，M4 在长程编码任务上的表现得到提升，同时在专业知识、芯片设计、金融商业、3D 建模与视频制作以及电脑操作等任务上展现出国内模",
+      "published": "2026-12-04",
+      "source": "极客公园",
+      "tag": "Startup"
+    },
+    {
+      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+      "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of spac",
+      "published": "2026-12-04",
+      "source": "MIT Tech Review",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the ",
+      "published": "2026-12-04",
+      "source": "MIT Tech Review",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+      "link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+      "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wi",
+      "published": "2026-12-04",
+      "source": "MIT Tech Review",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "2026 苹果年度 App 发布：AI 退居幕后，「古法手搓」获大奖",
+      "link": "https://www.ifanr.com/1698237?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "AI 退居幕后，好设计依然是主角。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "published": "2026-12-03",
+      "source": "爱范儿",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "新王 MiniMax M4 突袭！3T，谁说国模掉队了？",
+      "link": "https://www.ifanr.com/1698206?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "MiniMax 重回牌桌！#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "published": "2026-12-03",
+      "source": "爱范儿",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
+      "link": "https://sspai.com/post/119984",
+      "summary": "又到年末，一年一度的2026年AppStoreAwards年度应用大奖如期而至。今年，中国大陆地区的AppStore编辑从19款入围作品中选出了五款，四个app奖项分属iPhone、iPad、Mac和 ...查看全文",
+      "published": "2026-12-03",
+      "source": "少数派",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "新玩意 257｜少数派的编辑们最近买了啥？",
+      "link": "https://sspai.com/post/119988",
+      "summary": "编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ...查看全文",
+      "published": "2026-12-03",
+      "source": "少数派",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Oura Ring 5 体验：一枚替代不了手表的戒指",
+      "link": "https://sspai.com/post/119957",
+      "summary": "设备换了一代又一代，真正决定生活走向的，始终还是屏幕之外的我自己。查看全文",
+      "published": "2026-12-03",
+      "source": "少数派",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "IF 2027 参会指南｜拿好这张「入场地图」，别错过你想听的每一场",
+      "link": "http://www.geekpark.net/news/374871",
+      "summary": "点开这篇文章的朋友，先给自己鼓个掌！\n手速在线、运气加持，今年极客公园创新大会为数不多的入场券，被你稳稳收入囊中。\n这份期待，我们不敢怠慢：两天议程里，主舞台和小场深谈双线并行，内容密、选择多。为了让你不迷路、不错过真正想听的那场，我们整理好了这份参会指南。\n建议先收藏，到场前再翻一遍。👇\n&nbsp;\n01\n活动场地\n&nbsp;\n今年我们根据内容板块，将活动分布在四个不同空间。\n为了确保大家在大会两天时间里，不蜻蜓点水，而是真有收获。提醒大家 IF 大会每日的 主舞台 门票和每日单独主题的「小场深谈」门票，是相互独立的，不同的门票只能进入对应会场哦。（ P.S. 设置在会场 A 的一层展区",
+      "published": "2026-12-03",
+      "source": "极客公园",
+      "tag": "Startup"
+    },
+    {
+      "title": "拼多多「免费送货入村」满一年 乡村市场投入初见成效",
+      "link": "http://www.geekpark.net/news/374869",
+      "summary": "作者｜李苏\n编辑｜郑玄\n\n拼多多的长期主义，在乡村物流上的投入还在持续。\n11 月中旬，江西省婺源县甲路村的伞艺基地接待了四百多名前来研学的学生。这个村子制作纸伞的历史相传始于南宋咸淳年间，甲路纸伞制作技艺于 2021 年入选第五批国家级非物质文化遗产代表性项目名录。\n如今每天下午，一辆快递车把村民网购的包裹送进村，返程时带走游客购买的甲路伞。这是拼多多自 2025 年四季度开始试点的免费送货入村项目，目前已覆盖江西、河南等 10 多个省级行政区。\n11 月 19 日，拼多多发布 2026 年第三季度财报，当季营收同比基本持平，公司在免费送货入村等长期项目上的投入仍在继续。\n&nbsp;\n01",
+      "published": "2026-12-03",
+      "source": "极客公园",
+      "tag": "Startup"
+    },
+    {
+      "title": "有多少企业，其实根本没学会怎么用好 AI Coding？",
+      "link": "http://www.geekpark.net/news/374844",
+      "summary": "作者｜Cynthia\n编辑｜靖宇\n\n如果要列一份最了解中国企业 AI 落地进展的人物榜单，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光，肯定算其中一个。\n过去一年，他拜访了近 200 家企业。企业类型各不相同，但把 AI Coding 用进日常开发却是共同的默契。与此同时，他发现，几乎每家企业都困惑于相同的问题：工具买了，代码生成速度提上去了，为什么真实的业务交付效率没涨多少？AI Coding 真的为企业创造了价值了吗？什么是好的 AI Coding 实践？\n对阿里云来说，这也是他们当下最关心的核心命题。过去一年，在 AI 带动下，云服务市场几乎回到了 2018 年以前的增长速度。其中，",
+      "published": "2026-12-03",
+      "source": "极客公园",
+      "tag": "Startup"
+    },
+    {
+      "title": "苹果折叠屏手机问题持续，维修零件短缺；DeepSeek 开源昇腾生产级推理代码；「手搓」入选年度流行语｜极客早知道",
+      "link": "http://www.geekpark.net/news/374816",
+      "summary": "DeepSeek 开源昇腾生产级推理代码，已承接实际用户流量\n\n12 月 2 日消息，DeepSeek 宣布开源 DeepInfer 在华为昇腾平台上的生产级推理代码。此次更新覆盖算子优化、通信与内存管理、任务调度等环节。公司表示，这套方案已经在生产环境中承接 DeepSeek V4.1 Flash 的大规模用户流量，希望帮助其他团队加快国产算力部署。\n根据 DeepSeek 披露的线上数据，在指定昇腾机型、平均输入约 9.84 万 Token 的条件下，首字响应时间的中位数为 277 毫秒，单路输出速度约为每秒 138 个 Token。这些指标对应其公布的具体运行条件。\n报道同时指出，本次开",
+      "published": "2026-12-03",
+      "source": "极客公园",
+      "tag": "Startup"
+    },
+    {
+      "title": "Rethinking governance for AI at scale",
+      "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to ",
+      "published": "2026-12-03",
+      "source": "MIT Tech Review",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Building for two complementary modes of AI work",
+      "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an",
+      "published": "2026-12-03",
+      "source": "MIT Tech Review",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "The Download: A renewables power couple and encryption alarm bells",
+      "link": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths co",
+      "published": "2026-12-03",
+      "source": "MIT Tech Review",
+      "tag": "AI & Tech"
+    }
+  ]
+}
