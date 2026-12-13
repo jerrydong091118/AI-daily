@@ -1,11 +1,91 @@
 {
-  "date": "2026-12-12",
-  "total": 55,
+  "date": "2026-12-13",
+  "total": 48,
   "articles": [
     {
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "title": "刚刚，OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜",
+      "link": "https://www.ifanr.com/1700755?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "GitHub 快成「野生数学顶刊」了#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "published": "2026-12-13",
+      "source": "爱范儿",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
+      "link": "https://sspai.com/post/118271",
+      "summary": "如果一台设备在物理上属于你，在软件和固件层面却始终由厂商决定你能做什么，那么你究竟拥有了这台设备的多少？查看全文",
+      "published": "2026-12-13",
+      "source": "少数派",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "华为：2026 营收望超万亿，昇腾发货破百万；比尔·盖茨：黄仁勋并非无可替代；国际汽联：F1 需要中国车队，已有多家意向",
+      "link": "http://www.geekpark.net/news/375295",
+      "summary": "华为徐直军：今年营收有望超过万亿元，昇腾发货量突破百万\n12 月 12 日，华为「心声社区」公布了华为轮值董事长徐直军在「2026 全球核心供应伙伴大会」上的致辞，徐直军表示，华为经受住了最严峻的考验，今年公司经营稳健，规模有望突破历史最高值，超过万亿人民币，整体好于预期。\n徐直军提到，2026 年昇腾发货量突破百万，发货大幅增长，超出年初预期，未来 5 年昇腾有望取得 10 倍增长。昇腾芯片将以几乎一年一代算力翻倍的速度持续演进。（来源：澎湃新闻）\n\nOpenAI 将不会按计划于 2026 年发布硬件设备\n据报道，OpenAI 神秘的消费级硬件产品，将推迟至 2027 年才对外亮相，不再按最",
+      "published": "2026-12-13",
+      "source": "极客公园",
+      "tag": "Startup"
+    },
+    {
+      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+      "link": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+      "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
+      "published": "2026-12-12",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "published": "2026-12-12",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "link": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+      "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+      "published": "2026-12-12",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+      "link": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+      "summary": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
+      "published": "2026-12-12",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "published": "2026-12-12",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "published": "2026-12-12",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "The best apps for tracking your reading and discovering new books",
+      "link": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/",
+      "summary": "There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.",
+      "published": "2026-12-12",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+      "link": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
+      "summary": "Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.",
       "published": "2026-12-12",
       "source": "TechCrunch",
       "tag": "Startup"
@@ -27,17 +107,65 @@
       "tag": "AI & Tech"
     },
     {
-      "title": "Time to get back into Fortnite",
-      "link": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
-      "summary": "Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy 12-12, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about iShowSpeed and Meta's design team and the Clicks C",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in thei",
       "published": "2026-12-12",
       "source": "The Verge",
       "tag": "AI & Tech"
     },
     {
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI prod",
+      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+      "link": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+      "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the candidates below, I installed and removed Switch 2 ",
+      "published": "2026-12-12",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughl",
+      "published": "2026-12-12",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Ledger tells Taproot users to move funds",
+      "link": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+      "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the who",
+      "published": "2026-12-12",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Boys Noize on his tech obsessions and investing in yourself",
+      "link": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+      "summary": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he's out on the road, touring the world, and hitting the festival circuit. We want",
+      "published": "2026-12-12",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Why the SpaceX-Tesla merger fell apart",
+      "link": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
+      "summary": "Today, I&#8217;m talking with former superstar Verge reporter Sean O&#8217;Kane, who just joined The Wall Street Journal to cover Tesla. He&#8217;s here to talk about one of the biggest surprises in Elon Musk&#8217;s world in a while: the proposed merger between SpaceX and Tesla, which was abruptly ",
+      "published": "2026-12-12",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Teenage Engineering’s KO-Amp is almost a knockout",
+      "link": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
+      "summary": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of course, it looks cool as hell. The smartest thing TE did, though, was avoid pitching t",
+      "published": "2026-12-12",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Time to get back into Fortnite",
+      "link": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
+      "summary": "Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy 12-12, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about iShowSpeed and Meta's design team and the Clicks C",
       "published": "2026-12-12",
       "source": "The Verge",
       "tag": "AI & Tech"
@@ -80,62 +208,6 @@
       "summary": "OpenAI 最强 AI 模型：GPT-6.3 Astra 速度飙升 25%，首次解锁原生音视频理解\n12 月 12 日消息，OpenAI 发布全新旗舰 AI 模型 GPT-6.3 Astra，官方称其更聪明、更快速，也更善于协作，在编程、视觉设计和专业工作领域全面拓展能力边界。\nGPT‑6.3 Astra 即日起在 ChatGPT 和 Codex 中向所有 Plus、Pro、Business、Edu 和 Enterprise 用户逐步推出，同时在 API 中以 gpt-6.3-astra 的名称提供。\nAPI 中每百万 Token 的价格与 GPT-6.2 Astra 保持不变：输入为 8 ",
       "published": "2026-12-12",
       "source": "极客公园",
-      "tag": "Startup"
-    },
-    {
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-      "published": "2026-12-11",
-      "source": "TechCrunch",
-      "tag": "Startup"
-    },
-    {
-      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-      "link": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
-      "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
-      "published": "2026-12-11",
-      "source": "TechCrunch",
-      "tag": "Startup"
-    },
-    {
-      "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
-      "link": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
-      "summary": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
-      "published": "2026-12-11",
-      "source": "TechCrunch",
-      "tag": "Startup"
-    },
-    {
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-      "published": "2026-12-11",
-      "source": "TechCrunch",
-      "tag": "Startup"
-    },
-    {
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-      "published": "2026-12-11",
-      "source": "TechCrunch",
-      "tag": "Startup"
-    },
-    {
-      "title": "Jensen Huang had another bad day in Congress",
-      "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-      "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
-      "published": "2026-12-11",
-      "source": "TechCrunch",
-      "tag": "Startup"
-    },
-    {
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-      "published": "2026-12-11",
-      "source": "TechCrunch",
       "tag": "Startup"
     },
     {
@@ -187,54 +259,6 @@
       "tag": "AI & Tech"
     },
     {
-      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only suppor",
-      "published": "2026-12-11",
-      "source": "The Verge",
-      "tag": "AI & Tech"
-    },
-    {
-      "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
-      "link": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
-      "summary": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted in the image above), microSD Express cards are si",
-      "published": "2026-12-11",
-      "source": "The Verge",
-      "tag": "AI & Tech"
-    },
-    {
-      "title": "Matic is making a robot with arms",
-      "link": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
-      "summary": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline \"A helping hand.\" An accompanying image reveals the robot is about the size ",
-      "published": "2026-12-11",
-      "source": "The Verge",
-      "tag": "AI & Tech"
-    },
-    {
-      "title": "The Verge’s 2026 holiday gift guide",
-      "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things r",
-      "published": "2026-12-11",
-      "source": "The Verge",
-      "tag": "AI & Tech"
-    },
-    {
-      "title": "Resident Evil Requiem is half off for the first time for a few more hours",
-      "link": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
-      "summary": "The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $34.99 on PlayStation 5, Xbox Series X, and on Nintendo Switch 2 (Game-Key Card) at Amazon — not bad for ",
-      "published": "2026-12-11",
-      "source": "The Verge",
-      "tag": "AI & Tech"
-    },
-    {
-      "title": "Harley-Davidson&#8217;s electric motorcycle spin-off LiveWire filed for bankruptcy",
-      "link": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
-      "summary": "Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after saying in October there was \"substantial doubt\" it could continue. At the time, the Harley-Davidson spin-off raised concerns about \"recurring operating losses\" and \"negative cash flows,\" and said it had form",
-      "published": "2026-12-11",
-      "source": "The Verge",
-      "tag": "AI & Tech"
-    },
-    {
       "title": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7",
       "link": "https://www.ifanr.com/1700660?utm_source=rss&utm_medium=rss&utm_campaign",
       "summary": "当智商不再稀缺，审美就是生产力。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
@@ -270,14 +294,6 @@
       "title": "TGA 2026 汇总：《逆转裁判》十年归来，GTA 6 领跑诸神之战",
       "link": "https://www.ifanr.com/1700415?utm_source=rss&utm_medium=rss&utm_campaign",
       "summary": "诸神之战#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "published": "2026-12-11",
-      "source": "爱范儿",
-      "tag": "AI & Tech"
-    },
-    {
-      "title": "预售价 33.98 万元！标配线控底盘，但智己 LS9 2.0 不只想做一辆好开的车",
-      "link": "https://www.ifanr.com/1700384?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "技术之外，智己也在研究怎么做好一辆家用车#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "published": "2026-12-11",
       "source": "爱范儿",
       "tag": "AI & Tech"
@@ -367,78 +383,6 @@
       "link": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
       "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI ",
       "published": "2026-12-11",
-      "source": "MIT Tech Review",
-      "tag": "AI & Tech"
-    },
-    {
-      "title": "一日一技｜借 ESP8266 实现 NAS 远程开机",
-      "link": "https://sspai.com/post/117393",
-      "summary": "用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。查看全文",
-      "published": "2026-12-10",
-      "source": "少数派",
-      "tag": "AI & Tech"
-    },
-    {
-      "title": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
-      "link": "https://sspai.com/post/93614",
-      "summary": "你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。查看全文",
-      "published": "2026-12-10",
-      "source": "少数派",
-      "tag": "AI & Tech"
-    },
-    {
-      "title": "字节、阿里、Sand.ai，AI 视频打响新一轮商业化战争",
-      "link": "http://www.geekpark.net/news/375235",
-      "summary": "作者｜Moonshot\n编辑｜郑玄\n\n在通用大模型领域，OpenAI、Anthropic 和 Google（OAG）常被称为全球大模型的「御三家」。\n到了 2026 年底，国产视频模型也出现了类似的竞争故事。今年风光了一整年的 Seedance，迎来了两个强劲的挑战者：Sand.ai 的 MAGI-2，以及阿里于 12 月 8 日发布的 HappyWan。\n近期，三款模型一度占据 Higgsfield Arena 视频模型盲测榜单的前三席。\n\n12 月 7 日 Higgsfield Arena 的榜单记录｜图片来源：SandBase\n国产 AI 视频领域，似乎也有了自己的「御三家」。\n三家公司",
-      "published": "2026-12-10",
-      "source": "极客公园",
-      "tag": "Startup"
-    },
-    {
-      "title": "70 亿美元估值，一年半翻 10 倍，这家公司要做给 Agent 做「谷歌」",
-      "link": "http://www.geekpark.net/news/375233",
-      "summary": "作者｜Wildcard\n编辑｜靖宇\n\n为验证一家刚拿到天价融资的初创公司到底有什么壁垒，我在终端里花五分钱跑了一次接口请求。\n输入一长串自然语言，让它去找「独立工程师分析传统关键词搜索，为何对 AI Agent 和 RAG 失效的博客」。1.83 秒后，屏幕跳出 5 条 JSON 格式的结果。里面没有一条 SEO 营销聚合页，直接捞出了 2026 年的几篇 arXiv 最新检索论文，以及独立工程师 Sara Zan 探讨 grep 与向量数据库优劣的技术长文。\n提供这个接口的公司叫 Exa。\n就在当地时间 12 月 9 日，这家连 C 端网页搜索首页都主动砍掉的 AI 搜索基础设施公司，宣布完",
-      "published": "2026-12-10",
-      "source": "极客公园",
-      "tag": "Startup"
-    },
-    {
-      "title": "当 Agent 开始自己查数据，亚马逊押注了一只「鸭子」",
-      "link": "http://www.geekpark.net/news/375231",
-      "summary": "今年的 AWS re:Invent 上，风头最盛的明星之一，是一只「鸭子」——开源数据库 DuckDB。在数据分析师和开发者圈子里，它早就小有名气，但这一次待遇明显不一样了：DuckLAB 联合创始人 Hannes Mühleisen 连续两天登上大会主舞台。AWS CEO Matt Garman 一再强调 DuckDB 的重要性：「未来，AWS 希望开发者和 AI Agent 用同一套 DuckDB 查询语言，就能把亚马逊旗下各种数据分析服务都调动起来。」「为 Agent 重构云基础设施」，是贯穿今年大会的主线。芯片决定了大模型跑得多快，但一个 Agent 能不能真替人干活，还得看它能不能从",
-      "published": "2026-12-10",
-      "source": "极客公园",
-      "tag": "Startup"
-    },
-    {
-      "title": "一只售价 1100 元的蝴蝶，让我们重新看了看硬件行业",
-      "link": "http://www.geekpark.net/news/375230",
-      "summary": "硬件越来越像机器人，做它的人却不像工程师了。作者｜Li Yuan编辑｜郑玄没有螺旋桨的嗡鸣，也没有任何绳索牵引，一只扑翼仿生蝴蝶就这样扇着轻薄的翅膀，晃晃悠悠飞进了会场半空。这是地瓜机器人 DDC 2026 首届黑客松的决赛现场——近 3000 人报名，筛出 124 位选手在会场里限时 48 小时把想法落到硬件真机上，最终只有 10 组能站上这个舞台。就在蝴蝶腾空的那一刻，全场几乎所有人的视线都被钉在了半空里。平时看惯了硬核项目的评委席全员爆灯：科沃斯 CEO 钱程直言，自己平时不太认可机器人玩具，但这一只很想买给女儿；线性资本创始合伙人王淮干脆直接摸出手机，给台上选手发私信催着下单。更有趣的",
-      "published": "2026-12-10",
-      "source": "极客公园",
-      "tag": "Startup"
-    },
-    {
-      "title": "The Download: An AI doomsday forecast and the end of gas stations",
-      "link": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential repor",
-      "published": "2026-12-10",
-      "source": "MIT Tech Review",
-      "tag": "AI & Tech"
-    },
-    {
-      "title": "The EV transition is coming. What happens to gas stations?",
-      "link": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
-      "summary": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the gas stations we have in operation today. As researchers found in a new study, we’",
-      "published": "2026-12-10",
-      "source": "MIT Tech Review",
-      "tag": "AI & Tech"
-    },
-    {
-      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-      "link": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
-      "summary": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Gr",
-      "published": "2026-12-10",
       "source": "MIT Tech Review",
       "tag": "AI & Tech"
     }
