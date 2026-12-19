@@ -1,0 +1,382 @@
+{
+  "date": "2026-12-19",
+  "total": 47,
+  "articles": [
+    {
+      "title": "Cybersecurity leaders are not alright",
+      "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+      "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+      "published": "2026-12-19",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "What Colossal didn’t say about its dire wolves",
+      "link": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+      "summary": "The dire wolf story is coming apart.",
+      "published": "2026-12-19",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
+      "link": "https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "published": "2026-12-19",
+      "source": "爱范儿",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线",
+      "link": "https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "把智商维持在够用的及格线之上，再把速度和价格卷到极致，也是接下来所有模型厂商都要硬啃的本分。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "published": "2026-12-19",
+      "source": "爱范儿",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "published": "2026-12-18",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+      "link": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+      "summary": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
+      "published": "2026-12-18",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "published": "2026-12-18",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "published": "2026-12-18",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+      "link": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+      "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
+      "published": "2026-12-18",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+      "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+      "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
+      "published": "2026-12-18",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+      "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+      "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
+      "published": "2026-12-18",
+      "source": "Ars Technica",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+      "published": "2026-12-18",
+      "source": "Ars Technica",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+      "published": "2026-12-18",
+      "source": "Ars Technica",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+      "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+      "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+      "published": "2026-12-18",
+      "source": "Ars Technica",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "State Department takes systems offline amid cybersecurity investigation",
+      "link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+      "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
+      "published": "2026-12-18",
+      "source": "Ars Technica",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Foxfire is the key to this wooden necklace's green glow",
+      "link": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
+      "summary": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
+      "published": "2026-12-18",
+      "source": "Ars Technica",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+      "link": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
+      "summary": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
+      "published": "2026-12-18",
+      "source": "Ars Technica",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+      "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+      "published": "2026-12-18",
+      "source": "Ars Technica",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacke",
+      "published": "2026-12-18",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initi",
+      "published": "2026-12-18",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" say",
+      "published": "2026-12-18",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+      "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+      "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo",
+      "published": "2026-12-18",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
+      "link": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
+      "summary": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42 off) with promo code JINGLEBELLS, which beats its Black Friday",
+      "published": "2026-12-18",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "007 First Light is getting a sequel",
+      "link": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
+      "summary": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway. While we don't know anything about",
+      "published": "2026-12-18",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "The Snap Specs are a disaster",
+      "link": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
+      "summary": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere. Then I opened a Lens - Snap's name for apps - for playing darts. [&#82",
+      "published": "2026-12-18",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "The first live-action Zelda movie footage is coming next week",
+      "link": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
+      "summary": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says that the stream \"will feature footage from the film, giving a",
+      "published": "2026-12-18",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "刚刚，Seedance 2.6 首发上线 LibTV！不卷特效卷「演技」，连「忍住不哭」都演活了",
+      "link": "https://www.ifanr.com/1702652?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "戏还得靠「懂人」来拍#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "published": "2026-12-18",
+      "source": "爱范儿",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "地平线公布新一代旗舰智驾芯片征程 7P，下一代 HSD 冲击千公里一次接管",
+      "link": "https://www.ifanr.com/1702630?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "地平线并不只想做汽车智驾。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "published": "2026-12-18",
+      "source": "爱范儿",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "AI 助理帮我们做了很多，但让我们更自由了吗？｜2026 明日产品榜单年度对话",
+      "link": "https://www.ifanr.com/1702586?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "在 Agent 时代守护人的意义#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "published": "2026-12-18",
+      "source": "爱范儿",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "给汽车智驾开会员，为什么让人这么别扭？",
+      "link": "https://www.ifanr.com/1702556?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "欢迎来到大订阅时代#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "published": "2026-12-18",
+      "source": "爱范儿",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "博主教我学 AI，ChatGPT 却说这是在毁掉我？",
+      "link": "https://www.ifanr.com/1702504?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "与不确定性共处#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "published": "2026-12-18",
+      "source": "爱范儿",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "2026 年度单词：AI 时代，我们更需要「能动性」",
+      "link": "https://www.ifanr.com/1701933?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "Use agents. Have agency.#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "published": "2026-12-18",
+      "source": "爱范儿",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "本周看什么 | 最近值得一看的 9 部作品",
+      "link": "https://sspai.com/post/120995",
+      "summary": "☕️TL;DR近期佳作推荐：[韩剧]梦响年代、[电影]沧海琴声、[电影]戴高乐之战：淬炼时代、[韩剧]好搭档2、[美剧]好女儿、[台剧]我们的蓝调时光、[英剧]我是海伦、[真人秀]钢铁女人团3、[综艺 ...查看全文",
+      "published": "2026-12-18",
+      "source": "少数派",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设",
+      "link": "https://sspai.com/prime/story/inside-release-notes-261218",
+      "summary": "iPhone13mini，现（拟）以Android提供考验小屏手机党诚意的时刻（又）到了。2022年，因为找不到合适的屏幕供应商，Pebble创始人EricMigicovsky提出的SmallAndr ...查看全文本文为会员文章，出自《单篇文章》，订阅后可阅读全文。",
+      "published": "2026-12-18",
+      "source": "少数派",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
+      "link": "https://sspai.com/post/119798",
+      "summary": "Lokey 是一款主打离线输入的 iOS 中文输入法，在尽可能还原原生键盘手感的同时，支持自定义词库、本地纠错和多种拼音输入方案。查看全文",
+      "published": "2026-12-18",
+      "source": "少数派",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "11月音乐精选：听这6张专辑，开启新的缘分",
+      "link": "https://sspai.com/post/120946",
+      "summary": "编者注：2026年我们将重启少数派音乐推荐栏目FM3.14，特邀资深音乐从业者及爱好者为大家推荐优质的华语独立、流行音乐，今年我们也很荣幸邀请到老朋友飞傲，为本栏目冠名。飞傲目前拥有品牌以音乐发烧友为 ...查看全文",
+      "published": "2026-12-18",
+      "source": "少数派",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等",
+      "link": "https://sspai.com/post/120954",
+      "summary": "Anthropic 与 Arm 合作推进 MHS 标准、一加发布 Turbo 7 系列等。查看全文",
+      "published": "2026-12-18",
+      "source": "少数派",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "The Download: Changing Hollywood’s longevity narrative",
+      "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substan",
+      "published": "2026-12-18",
+      "source": "MIT Tech Review",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Why people aren’t always on board with longevity research",
+      "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+      "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’l",
+      "published": "2026-12-18",
+      "source": "MIT Tech Review",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "The shocking methane math of the data center boom",
+      "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google,",
+      "published": "2026-12-18",
+      "source": "MIT Tech Review",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧",
+      "link": "https://sspai.com/post/99910",
+      "summary": "这篇文章整理了一些能够让你更好地保护 iPhone 数据和隐私安全的技巧，希望能对你有所帮助。查看全文",
+      "published": "2026-12-17",
+      "source": "少数派",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
+      "link": "https://sspai.com/post/120090",
+      "summary": "夫妻兼职开店的第三年，我们不仅对经营有了更成熟的理解，也开始借助 AI 更从容地应对各种困难。查看全文",
+      "published": "2026-12-17",
+      "source": "少数派",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "趁着年底，我们把几款复古周边做成了盲盒",
+      "link": "https://sspai.com/post/120850",
+      "summary": "如果你经常逛少数派的商城，或许会发现，我们对上个世纪的电子产品有些偏爱。过去几年里，我们陆续把初代Macintosh做成了充电器，把BB机做成了移动电源，今年又和飞傲一起，做了一台能放在桌上听唱片的C ...查看全文",
+      "published": "2026-12-17",
+      "source": "少数派",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+      "link": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+      "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more evidently evil longevity seekers like Harry Potter’s Vol",
+      "published": "2026-12-17",
+      "source": "MIT Tech Review",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "link": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the ",
+      "published": "2026-12-17",
+      "source": "MIT Tech Review",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Why is the world so worried about China’s control of rare earths?",
+      "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you ",
+      "published": "2026-12-17",
+      "source": "MIT Tech Review",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "These 10 charts show what changed in AI in 2026",
+      "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "summary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies",
+      "published": "2026-12-17",
+      "source": "MIT Tech Review",
+      "tag": "AI & Tech"
+    }
+  ]
+}
