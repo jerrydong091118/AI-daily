@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Daily · 2026-12-26 · 周六</title>
+  <style>
+    :root {
+      --bg: #F8F9FA;
+      --card-bg: #FFFFFF;
+      --border: #E8E8E8;
+      --text-primary: #1A1A1A;
+      --text-secondary: #666666;
+      --text-muted: #999999;
+      --accent: #185FA5;
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text-primary);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    /* 顶部标题区 */
+    .hero {
+      background: linear-gradient(135deg, #1A1A2E 0%, #16213E 50%, #0F3460 100%);
+      color: white;
+      padding: 3rem 2rem 2.5rem;
+      text-align: center;
+    }
+    .hero-eyebrow {
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.5);
+      margin-bottom: 8px;
+    }
+    .hero h1 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      margin-bottom: 4px;
+    }
+    .hero-date {
+      font-size: 14px;
+      color: rgba(255,255,255,0.6);
+    }
+    .hero-stats {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      margin-top: 1.5rem;
+    }
+    .hero-stat {
+      text-align: center;
+    }
+    .hero-stat-num {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #5BC8F5;
+    }
+    .hero-stat-label {
+      font-size: 12px;
+      color: rgba(255,255,255,0.5);
+    }
+
+    /* 内容区 */
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 4rem;
+    }
+
+    /* 分区标题 */
+    .tag-section {
+      margin-bottom: 3rem;
+    }
+    .tag-section-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.5rem 0 0.75rem;
+      margin-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .tag-label {
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+    .tag-count {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* 卡片网格 */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 1rem;
+    }
+
+    /* 文章卡片 */
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.1rem 1.2rem;
+      transition: box-shadow 0.2s, transform 0.2s;
+      display: flex;
+      flex-direction: column;
+    }
+    .card:hover {
+      box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+      transform: translateY(-2px);
+    }
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .tag {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+    .source {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .card-title {
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 1.5;
+      margin-bottom: 8px;
+      flex: 1;
+    }
+    .card-title a {
+      color: var(--text-primary);
+      text-decoration: none;
+    }
+    .card-title a:hover {
+      color: var(--accent);
+    }
+    .card-summary {
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.7;
+      margin-bottom: 10px;
+      flex: 1;
+    }
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+    }
+    .date {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+    .read-more {
+      font-size: 12px;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .read-more:hover {
+      text-decoration: underline;
+    }
+
+    /* 底部 */
+    .footer {
+      text-align: center;
+      padding: 2rem;
+      font-size: 12px;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+    }
+    .footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    /* 响应式 */
+    @media (max-width: 640px) {
+      .hero { padding: 2rem 1rem 1.5rem; }
+      .hero h1 { font-size: 1.6rem; }
+      .container { padding: 1.5rem 1rem 3rem; }
+      .card-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <p class="hero-eyebrow">AI Daily</p>
+    <h1>今日 AI & 创业资讯</h1>
+    <p class="hero-date">2026-12-26 · 周六</p>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <div class="hero-stat-num">47</div>
+        <div class="hero-stat-label">篇精选文章</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">2</div>
+        <div class="hero-stat-label">个分类</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">7</div>
+        <div class="hero-stat-label">个来源</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    
+    <section class="tag-section">
+      <div class="tag-section-header" style="border-left: 3px solid #185FA5">
+        <span class="tag-label" style="color:#185FA5">AI & Tech</span>
+        <span class="tag-count">31 条</span>
+      </div>
+      <div class="card-grid">
+        
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">AI & Tech</span>
+      <span class="source">爱范儿</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://www.ifanr.com/1702585?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank">这套挂在墙上的音响，装下了半个世纪的听歌史</a>
+    </h2>
+    <p class="card-summary">复古，也可以很潮#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>
+    <div class="card-footer">
+      <span class="date">2026-12-26</span>
+      <a href="https://www.ifanr.com/1702585?utm_source=rss&utm_medium=rss&utm_campaign" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">AI & Tech</span>
+      <span class="source">爱范儿</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank">早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻</a>
+    </h2>
+    <p class="card-summary">· 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统
+· SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进
+· 浙江完成首例植入式脑机接口临床应用#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>
+    <div class="card-footer">
+      <span class="date">2026-12-26</span>
+      <a href="https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">AI & Tech</span>
+      <span class="source">Ars Technica</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/" target="_blank">My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to</a>
+    </h2>
+    <p class="card-summary">This holiday season, give the gift of repairability.</p>
+    <div class="card-footer">
+      <span class="date">2026-12-25</span>
+      <a href="https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">AI & Tech</span>
+      <span class="source">The Verge</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni" target="_blank">I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good</a>
+    </h2>
+    <p class="card-summary">I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a "dialed" Negroni recipe. For the uninitiated, a Negroni is a famously s</p>
+    <div class="card-footer">
+      <span class="date">2026-12-25</span>
+      <a href="https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">AI & Tech</span>
+      <span class="source">The Verge</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth" target="_blank">Jensen Huang and the dark side of the founder myth</a>
+    </h2>
+    <p class="card-summary">It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8230</p>
+    <div class="card-footer">
+      <span class="date">2026-12-25</span>
+      <a href="https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">AI & Tech</span>
+      <span class="source">The Verge</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning" target="_blank">Volkswagen is the canary in China’s automotive coal mine</a>
+    </h2>
+    <p class="card-summary">Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed t</p>
+    <div class="card-footer">
+      <span class="date">2026-12-25</span>
+      <a href="https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">AI & Tech</span>
+      <span class="source">爱范儿</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://www.ifanr.com/1704616?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank">什么样的辅助驾驶，才值得付费？</a>
+    </h2>
+    <p class="card-summary">辅助驾驶又上热搜了，这次和你的钱包有关。过去，车企之间比的是谁先让辅助驾驶上车，现在的问题变成了：如何让用户愿意为它付钱。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>
+    <div class="card-footer">
+      <span class="date">2026-12-25</span>
+      <a href="https://www.ifanr.com/1704616?utm_source=rss&utm_medium=rss&utm_campaign" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">AI & Tech</span>
+      <span class="source">爱范儿</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://www.ifanr.com/1704595?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank">揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜先锋榜单</a>
+    </h2>
+    <p class="card-summary">我们相信，真正值得期待的技术进步，应当让人拥有更多选择生活的自由，以及创造新事物的勇气。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>
+    <div class="card-footer">
+      <span class="date">2026-12-25</span>
+      <a href="https://www.ifanr.com/1704595?utm_source=rss&utm_medium=rss&utm_campaign" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">AI & Tech</span>
+      <span class="source">爱范儿</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://www.ifanr.com/1704388?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank">花5美元就能抄走别人5年心血，AI正在催生一种廉价的优越感</a>
+    </h2>
+    <p class="card-summary">我们或许都需要重新寻找属于自己的「The Unscalable」（不可加速之物）#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>
+    <div class="card-footer">
+      <span class="date">2026-12-25</span>
+      <a href="https://www.ifanr.com/1704388?utm_source=rss&utm_medium=rss&utm_campaign" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">AI & Tech</span>
+      <span class="source">爱范儿</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank">中国智能硬件出海，过去要说服消费者，现在还要说服 AI</a>
+    </h2>
+    <p class="card-summary">中国的供应链让想法和产品之间的距离无限短，但产品到消费者之间的距离并未变短。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>
+    <div class="card-footer">
+      <span class="date">2026-12-25</span>
+      <a href="https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">AI & Tech</span>
+      <span class="source">爱范儿</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://www.ifanr.com/1704501?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank">早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨</a>
+    </h2>
+    <p class="card-summary">· 曝 SpaceX 计划在 2027 年采购约 2500 亿美元英伟达芯片
+· 《白色相簿 2 Visual Enhanced》上线 Steam，首次支持简繁中文
+· 追觅确认参加 CES 2027，但不设独立展台#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>
+    <div class="card-footer">
+      <span class="date">2026-12-25</span>
+      <a href="https://www.ifanr.com/1704501?utm_source=rss&utm_medium=rss&utm_campaign" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">AI & Tech</span>
+      <span class="source">少数派</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://sspai.com/post/121577" target="_blank">本周看什么 | 最近值得一看的 10 部作品</a>
+    </h2>
+    <p class="card-summary">☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、[ ...查看全文</p>
+    <div class="card-footer">
+      <span class="date">2026-12-25</span>
+      <a href="https://sspai.com/post/121577" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">AI & Tech</span>
+      <span class="source">少数派</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://sspai.com/post/121353" target="_blank">城市漫步指南：如果在神户悠闲地「生活」一天</a>
+    </h2>
+    <p class="card-summary">2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份 ...查看全文</p>
+    <div class="card-footer">
+      <span class="date">2026-12-25</span>
+      <a href="https://sspai.com/post/121353" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">AI & Tech</span>
+      <span class="source">少数派</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://sspai.com/post/119962" target="_blank">怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm</a>
+    </h2>
+    <p class="card-summary">这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。查看全文</p>
+    <div class="card-footer">
+      <span class="date">2026-12-25</span>
+      <a href="https://sspai.com/post/119962" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">AI & Tech</span>
+      <span class="source">少数派</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://sspai.com/post/121513" target="_blank">派早报：腾讯混元发布 Hy4.1 flash 模型等</a>
+    </h2>
+    <p class="card-summary">智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等查看全文</p>
+    <div class="card-footer">
+      <span class="date">2026-12-25</span>
+      <a href="https://sspai.com/post/121513" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">AI & Tech</span>
+      <span class="source">MIT Tech Review</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/" target="_blank">Tiny trackers are unlocking the lives of insects</a>
+    </h2>
+    <p class="card-summary">In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching </p>
+    <div class="card-footer">
+      <span class="date">2026-12-25</span>
+      <a href="https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">AI & Tech</span>
+      <span class="source">Ars Technica</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/" target="_blank">Celebrate nature's wild and wacky creatures with Animal Oddballs</a>
+    </h2>
+    <p class="card-summary">Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs</p>
+    <div class="card-footer">
+      <span class="date">2026-12-24</span>
+      <a href="https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">AI & Tech</span>
+      <span class="source">Ars Technica</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/" target="_blank">A spacecraft looked back at Earth to see how to spot oceans on exoplanets</a>
+    </h2>
+    <p class="card-summary">Watching Earth from spacecraft to understand what living planets look like.</p>
+    <div class="card-footer">
+      <span class="date">2026-12-24</span>
+      <a href="https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">AI & Tech</span>
+      <span class="source">Ars Technica</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/" target="_blank">The best tech of 2026 wasn't the stuff companies wanted me to buy</a>
+    </h2>
+    <p class="card-summary">Cheap hardware, custom firmware, and the enduring joy of doing it yourself.</p>
+    <div class="card-footer">
+      <span class="date">2026-12-24</span>
+      <a href="https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">AI & Tech</span>
+      <span class="source">Ars Technica</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/" target="_blank">We made some big predictions for 2026 in spaceflight. How did we do?</a>
+    </h2>
+    <p class="card-summary">We're still waiting on 14 of the 20 things we thought might happen in 2026.</p>
+    <div class="card-footer">
+      <span class="date">2026-12-24</span>
+      <a href="https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">AI & Tech</span>
+      <span class="source">The Verge</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update" target="_blank">Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul</a>
+    </h2>
+    <p class="card-summary">Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a "rebirth" for the poorly received hardware. OS3 - which it calls an "agentic operating system" - arrives on the R1 having previously launched on macOS, Windows, and Linux in Septembe</p>
+    <div class="card-footer">
+      <span class="date">2026-12-24</span>
+      <a href="https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">AI & Tech</span>
+      <span class="source">The Verge</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale" target="_blank">Aqara’s feature-rich smart thermostat is 25 percent off for today only</a>
+    </h2>
+    <p class="card-summary">If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-tim</p>
+    <div class="card-footer">
+      <span class="date">2026-12-24</span>
+      <a href="https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">AI & Tech</span>
+      <span class="source">The Verge</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes" target="_blank">Meta employees knew AI answers might ‘drive traffic away from publishers’</a>
+    </h2>
+    <p class="card-summary">An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that "we're benefitting from their content without sharing the benefits($$)." A varie</p>
+    <div class="card-footer">
+      <span class="date">2026-12-24</span>
+      <a href="https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">AI & Tech</span>
+      <span class="source">The Verge</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026" target="_blank">Here are 25 thoughtful digital gifts you can still pick up before Christmas</a>
+    </h2>
+    <p class="card-summary">The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall. For inst</p>
+    <div class="card-footer">
+      <span class="date">2026-12-24</span>
+      <a href="https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">AI & Tech</span>
+      <span class="source">The Verge</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands" target="_blank">Meta ordered to stop selling smart glasses in the Netherlands</a>
+    </h2>
+    <p class="card-summary">A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to im</p>
+    <div class="card-footer">
+      <span class="date">2026-12-24</span>
+      <a href="https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">AI & Tech</span>
+      <span class="source">爱范儿</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://www.ifanr.com/1704472?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank">2027 款极氪 001 预售开启！外观六年没变，它还能靠什么赢</a>
+    </h2>
+    <p class="card-summary">不换壳的第六年，极氪继续给 001 加东西。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>
+    <div class="card-footer">
+      <span class="date">2026-12-24</span>
+      <a href="https://www.ifanr.com/1704472?utm_source=rss&utm_medium=rss&utm_campaign" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">AI & Tech</span>
+      <span class="source">少数派</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://sspai.com/post/121231" target="_blank">30 岁开始的养老计划，为了 80 岁还能独立拉屎</a>
+    </h2>
+    <p class="card-summary">我想了半天，觉得无论如何，得能自己上厕所。查看全文</p>
+    <div class="card-footer">
+      <span class="date">2026-12-24</span>
+      <a href="https://sspai.com/post/121231" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">AI & Tech</span>
+      <span class="source">少数派</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://sspai.com/post/121329" target="_blank">给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？</a>
+    </h2>
+    <p class="card-summary">如果你想收藏一部电影的蓝光碟，却纠结于买哪一个版本，这篇文章将带你了解不同厂牌的蓝光碟。查看全文</p>
+    <div class="card-footer">
+      <span class="date">2026-12-24</span>
+      <a href="https://sspai.com/post/121329" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">AI & Tech</span>
+      <span class="source">少数派</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://sspai.com/post/121024" target="_blank">震惊瘫坐之余，我们如何思考 AI「神迹」</a>
+    </h2>
+    <p class="card-summary">祝你能找到内心当中的平和与安宁。查看全文</p>
+    <div class="card-footer">
+      <span class="date">2026-12-24</span>
+      <a href="https://sspai.com/post/121024" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">AI & Tech</span>
+      <span class="source">少数派</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://sspai.com/post/121384" target="_blank">派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等</a>
+    </h2>
+    <p class="card-summary">AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。查看全文</p>
+    <div class="card-footer">
+      <span class="date">2026-12-24</span>
+      <a href="https://sspai.com/post/121384" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">AI & Tech</span>
+      <span class="source">MIT Tech Review</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/" target="_blank">AI is giving people an extreme case of future shock</a>
+    </h2>
+    <p class="card-summary">Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-pers</p>
+    <div class="card-footer">
+      <span class="date">2026-12-24</span>
+      <a href="https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+      </div>
+    </section>
+    <section class="tag-section">
+      <div class="tag-section-header" style="border-left: 3px solid #3B6D11">
+        <span class="tag-label" style="color:#3B6D11">Startup</span>
+        <span class="tag-count">16 条</span>
+      </div>
+      <div class="card-grid">
+        
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#EAF3DE;color:#3B6D11">Startup</span>
+      <span class="source">虎嗅</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://www.huxiu.com/article/4917181.html?f=rss" target="_blank">硅谷顶级孵化器YC 合伙人：YC 正在转型为一家“AI 原生软件公司”，现在创业要做“智能体想要的东西”</a>
+    </h2>
+    <p class="card-summary"></p>
+    <div class="card-footer">
+      <span class="date">2026-12-26</span>
+      <a href="https://www.huxiu.com/article/4917181.html?f=rss" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#EAF3DE;color:#3B6D11">Startup</span>
+      <span class="source">虎嗅</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://www.huxiu.com/article/4917177.html?f=rss" target="_blank">一家170年的公司破产了</a>
+    </h2>
+    <p class="card-summary"></p>
+    <div class="card-footer">
+      <span class="date">2026-12-26</span>
+      <a href="https://www.huxiu.com/article/4917177.html?f=rss" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#EAF3DE;color:#3B6D11">Startup</span>
+      <span class="source">虎嗅</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://www.huxiu.com/article/4917180.html?f=rss" target="_blank">多数风投基金跑输标普500，硅谷大机构为什么还一直往里打钱？</a>
+    </h2>
+    <p class="card-summary"></p>
+    <div class="card-footer">
+      <span class="date">2026-12-26</span>
+      <a href="https://www.huxiu.com/article/4917180.html?f=rss" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#EAF3DE;color:#3B6D11">Startup</span>
+      <span class="source">虎嗅</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://www.huxiu.com/article/4917163.html?f=rss" target="_blank">中国第三条跨省地铁，诞生</a>
+    </h2>
+    <p class="card-summary">都市圈，越来越像一座城</p>
+    <div class="card-footer">
+      <span class="date">2026-12-26</span>
+      <a href="https://www.huxiu.com/article/4917163.html?f=rss" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#EAF3DE;color:#3B6D11">Startup</span>
+      <span class="source">虎嗅</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://www.huxiu.com/article/4917169.html?f=rss" target="_blank">DeepSeek便宜44倍，却输在三次全对</a>
+    </h2>
+    <p class="card-summary"></p>
+    <div class="card-footer">
+      <span class="date">2026-12-26</span>
+      <a href="https://www.huxiu.com/article/4917169.html?f=rss" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#EAF3DE;color:#3B6D11">Startup</span>
+      <span class="source">虎嗅</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://www.huxiu.com/article/4917176.html?f=rss" target="_blank">我愿意接过许艺馨递来的咖啡</a>
+    </h2>
+    <p class="card-summary"></p>
+    <div class="card-footer">
+      <span class="date">2026-12-26</span>
+      <a href="https://www.huxiu.com/article/4917176.html?f=rss" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#EAF3DE;color:#3B6D11">Startup</span>
+      <span class="source">虎嗅</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://www.huxiu.com/article/4917173.html?f=rss" target="_blank">潘石屹们的离岸信托，避风港起风了</a>
+    </h2>
+    <p class="card-summary"></p>
+    <div class="card-footer">
+      <span class="date">2026-12-26</span>
+      <a href="https://www.huxiu.com/article/4917173.html?f=rss" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#EAF3DE;color:#3B6D11">Startup</span>
+      <span class="source">虎嗅</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://www.huxiu.com/article/4917171.html?f=rss" target="_blank">毁书这件事有多可怕？</a>
+    </h2>
+    <p class="card-summary">大多数情况不值一提</p>
+    <div class="card-footer">
+      <span class="date">2026-12-26</span>
+      <a href="https://www.huxiu.com/article/4917171.html?f=rss" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#EAF3DE;color:#3B6D11">Startup</span>
+      <span class="source">TechCrunch</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/" target="_blank">A look back at the European unicorns of 2026</a>
+    </h2>
+    <p class="card-summary">57 new unicorns were born out of Europe in 2026 — more than one a week.</p>
+    <div class="card-footer">
+      <span class="date">2026-12-25</span>
+      <a href="https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#EAF3DE;color:#3B6D11">Startup</span>
+      <span class="source">TechCrunch</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/" target="_blank">2026 was the year AI pace-quitting became a thing</a>
+    </h2>
+    <p class="card-summary">Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.</p>
+    <div class="card-footer">
+      <span class="date">2026-12-25</span>
+      <a href="https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#EAF3DE;color:#3B6D11">Startup</span>
+      <span class="source">TechCrunch</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/" target="_blank">In defense of OpenAI’s anti-capitalist poet AI agents</a>
+    </h2>
+    <p class="card-summary">These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.</p>
+    <div class="card-footer">
+      <span class="date">2026-12-24</span>
+      <a href="https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#EAF3DE;color:#3B6D11">Startup</span>
+      <span class="source">TechCrunch</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/" target="_blank">Maven Pet tracks your dog’s vitals so you can chew them over with AI</a>
+    </h2>
+    <p class="card-summary">Maven Pet turns your pet's collar into a Fitbit with a chatbot.</p>
+    <div class="card-footer">
+      <span class="date">2026-12-24</span>
+      <a href="https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#EAF3DE;color:#3B6D11">Startup</span>
+      <span class="source">TechCrunch</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/" target="_blank">Why tech made us feel insane this year</a>
+    </h2>
+    <p class="card-summary">The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.</p>
+    <div class="card-footer">
+      <span class="date">2026-12-24</span>
+      <a href="https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#EAF3DE;color:#3B6D11">Startup</span>
+      <span class="source">TechCrunch</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/" target="_blank">Roblox to pay $75M to settle Texas child safety lawsuit</a>
+    </h2>
+    <p class="card-summary">Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.</p>
+    <div class="card-footer">
+      <span class="date">2026-12-24</span>
+      <a href="https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#EAF3DE;color:#3B6D11">Startup</span>
+      <span class="source">TechCrunch</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/" target="_blank">Popular to-do app Things now works with ChatGPT and Claude</a>
+    </h2>
+    <p class="card-summary">Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.</p>
+    <div class="card-footer">
+      <span class="date">2026-12-24</span>
+      <a href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-header">
+      <span class="tag" style="background:#EAF3DE;color:#3B6D11">Startup</span>
+      <span class="source">TechCrunch</span>
+    </div>
+    <h2 class="card-title">
+      <a href="https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/" target="_blank">Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks</a>
+    </h2>
+    <p class="card-summary">A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.</p>
+    <div class="card-footer">
+      <span class="date">2026-12-24</span>
+      <a href="https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/" class="read-more" target="_blank">阅读原文 ↗</a>
+    </div>
+  </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>由 AI Daily 自动抓取生成 · <a href="https://github.com" target="_blank">开源项目</a></p>
+  </footer>
+
+</body>
+</html>
