@@ -1,0 +1,390 @@
+{
+  "date": "2026-12-29",
+  "total": 48,
+  "articles": [
+    {
+      "title": "当 AI 成为密码学「破壁人」，手机安全的底牌是什么？",
+      "link": "https://www.ifanr.com/1704864?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "全球密码体系加速迁移，移动终端该如何应对？#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "published": "2026-12-29",
+      "source": "爱范儿",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "建议连夜卸载 Claude，这才叫 AI 安全",
+      "link": "https://www.ifanr.com/1705064?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "谁允许你偷偷检查我电脑了？？#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "published": "2026-12-29",
+      "source": "爱范儿",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架",
+      "link": "https://www.ifanr.com/1705017?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "· 消息称英伟达重组 AI 芯片测试团队\n· 追觅最高 6000 万美元贷款获批，仍待签约\n· 小鹏成立芯片公司极睿智芯，首批合作瞄准 L4 级重载运输#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "published": "2026-12-29",
+      "source": "爱范儿",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
+      "link": "https://sspai.com/post/120982",
+      "summary": "我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。查看全文",
+      "published": "2026-12-29",
+      "source": "少数派",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
+      "link": "https://sspai.com/post/121835",
+      "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ...查看全文",
+      "published": "2026-12-29",
+      "source": "少数派",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "刚从古巴回来，我镜头里的港口被美国炸了",
+      "link": "https://www.huxiu.com/article/4917993.html?f=rss",
+      "summary": "",
+      "published": "2026-12-29",
+      "source": "虎嗅",
+      "tag": "Startup"
+    },
+    {
+      "title": "奔驰的第二次“国产”",
+      "link": "https://www.huxiu.com/article/4917992.html?f=rss",
+      "summary": "",
+      "published": "2026-12-29",
+      "source": "虎嗅",
+      "tag": "Startup"
+    },
+    {
+      "title": "机器人出口管制落地，真正考验的是合规能力",
+      "link": "https://www.huxiu.com/article/4917991.html?f=rss",
+      "summary": "",
+      "published": "2026-12-29",
+      "source": "虎嗅",
+      "tag": "Startup"
+    },
+    {
+      "title": "手工艺：新的老钱风？",
+      "link": "https://www.huxiu.com/article/4917990.html?f=rss",
+      "summary": "",
+      "published": "2026-12-29",
+      "source": "虎嗅",
+      "tag": "Startup"
+    },
+    {
+      "title": "Steam上怎么突然冒出来这么多“力工游戏”啊？",
+      "link": "https://www.huxiu.com/article/4917819.html?f=rss",
+      "summary": "",
+      "published": "2026-12-29",
+      "source": "虎嗅",
+      "tag": "Startup"
+    },
+    {
+      "title": "每天1200万亿Token，AI这笔账怎么算？",
+      "link": "https://www.huxiu.com/article/4917988.html?f=rss",
+      "summary": "",
+      "published": "2026-12-29",
+      "source": "虎嗅",
+      "tag": "Startup"
+    },
+    {
+      "title": "国产存储，打赢关键一仗",
+      "link": "https://www.huxiu.com/article/4917987.html?f=rss",
+      "summary": "",
+      "published": "2026-12-29",
+      "source": "虎嗅",
+      "tag": "Startup"
+    },
+    {
+      "title": "为什么每到这天，就有那么多人非要穿上他们的丑毛衣？",
+      "link": "https://www.huxiu.com/article/4916862.html?f=rss",
+      "summary": "圣诞节的丑毛衣",
+      "published": "2026-12-29",
+      "source": "虎嗅",
+      "tag": "Startup"
+    },
+    {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "published": "2026-12-28",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "Can a word-guessing game keep AI under control?",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "published": "2026-12-28",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "link": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+      "published": "2026-12-28",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "published": "2026-12-28",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+      "link": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+      "summary": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
+      "published": "2026-12-28",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "How Hinge is courting an AI-wary Gen Z",
+      "link": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+      "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center.",
+      "published": "2026-12-28",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+      "link": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "published": "2026-12-28",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+      "link": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "published": "2026-12-28",
+      "source": "TechCrunch",
+      "tag": "Startup"
+    },
+    {
+      "title": "Trump's attempts to prop up coal aren't working",
+      "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+      "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+      "published": "2026-12-28",
+      "source": "Ars Technica",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Scientists turned fish cells into lasers",
+      "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+      "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
+      "published": "2026-12-28",
+      "source": "Ars Technica",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Why zombie-ant corpses linger longer",
+      "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+      "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+      "published": "2026-12-28",
+      "source": "Ars Technica",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Big scientific publisher down for five days due to cybersecurity incident",
+      "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+      "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+      "published": "2026-12-28",
+      "source": "Ars Technica",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+      "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+      "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
+      "published": "2026-12-28",
+      "source": "Ars Technica",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "2026 was the year that AI changed security forever",
+      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "published": "2026-12-28",
+      "source": "Ars Technica",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "TV Technica: Our picks for best 2026 shows",
+      "link": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
+      "summary": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
+      "published": "2026-12-28",
+      "source": "Ars Technica",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+      "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best pri",
+      "published": "2026-12-28",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it inv",
+      "published": "2026-12-28",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relat",
+      "published": "2026-12-28",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+      "link": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+      "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, more conversational voice assistant with A",
+      "published": "2026-12-28",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "I’m ready to hand my inbox over to AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near [&#8230;]",
+      "published": "2026-12-28",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "The year AI broke our faith in the written world",
+      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely",
+      "published": "2026-12-28",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "The Pixel Tag is almost the best Android tracker around",
+      "link": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+      "summary": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware: the Pixel Tag. Was [",
+      "published": "2026-12-28",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "The AI race to where?",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards an",
+      "published": "2026-12-28",
+      "source": "The Verge",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频",
+      "link": "https://www.ifanr.com/1704965?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "我们让 Opus 5.6 拍一条全网最有 AI 味的视频，它挑了一把十二块钱的红色塑料凳。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "published": "2026-12-28",
+      "source": "爱范儿",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "史上最强 M 来了！四电机纯电宝马 M3 下周首发，全面超越燃油 M3",
+      "link": "https://www.ifanr.com/1704934?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "纯电的 M，会是更好的 M 吗？#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "published": "2026-12-28",
+      "source": "爱范儿",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "强烈推荐开启 ChatGPT 这个功能，提前感受一下 AGI",
+      "link": "https://www.ifanr.com/1704900?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "这聊天框比我还懂我#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "published": "2026-12-28",
+      "source": "爱范儿",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "花「中杯」的钱，干「超大杯」的活，这届 Flash 不讲武德",
+      "link": "https://www.ifanr.com/1704735?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "Ling-3.3-flash拿下开源flash模型最高分41分#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "published": "2026-12-28",
+      "source": "爱范儿",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」",
+      "link": "https://www.ifanr.com/1704707?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "让 AI 视频模型按需上岗#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "published": "2026-12-28",
+      "source": "爱范儿",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "派评 | 近期值得关注的 App",
+      "link": "https://sspai.com/post/121804",
+      "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文",
+      "published": "2026-12-28",
+      "source": "少数派",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "教育的新目标，绝不是换套题来做",
+      "link": "https://sspai.com/post/121710",
+      "summary": "去感受另一种教育，去成就另一种人。查看全文",
+      "published": "2026-12-28",
+      "source": "少数派",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势",
+      "link": "https://sspai.com/post/121230",
+      "summary": "突破通用控制限制，让三指手势也能传递。查看全文",
+      "published": "2026-12-28",
+      "source": "少数派",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "This invisible light could make indoor air safer",
+      "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light co",
+      "published": "2026-12-28",
+      "source": "MIT Tech Review",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "What’s next in space for 2027",
+      "link": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s",
+      "published": "2026-12-28",
+      "source": "MIT Tech Review",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
+      "link": "https://sspai.com/post/121734",
+      "summary": "国补带动销售超 2.4 万亿，将优化实施机制黄仁勋称英伟达将成为前沿模型公司北京移动默认关闭境外来电与短信接收功能黑客借 AI 攻击银企直联账户，有企业被盗数百万元央行发布多用途预付卡新规，首次将虚拟卡纳入监管亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影看看就行的简讯少数派的近期动态你可能错过的好文章查看全文",
+      "published": "2026-12-27",
+      "source": "少数派",
+      "tag": "AI & Tech"
+    },
+    {
+      "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
+      "link": "https://sspai.com/post/121442",
+      "summary": "AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己查看全文",
+      "published": "2026-12-27",
+      "source": "少数派",
+      "tag": "AI & Tech"
+    }
+  ]
+}
